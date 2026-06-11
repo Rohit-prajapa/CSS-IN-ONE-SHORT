@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body{
+            height: 100%;
+            width: 100%;
+        }
+        .container{
+            background-color: blue;
+            color: white;
+            height: 80vh;
+        }
+
+        @media screen  and(max-width:100px){
+            body{
+                background-color: brown;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Excepturi sit molestiae hic nihil eveniet magnam recusandae reiciendis expedita maiores, explicabo sequi atque numquam molestias impedit architecto facilis fuga consequatur tempora?
+    </div>
+</body>
+</html>

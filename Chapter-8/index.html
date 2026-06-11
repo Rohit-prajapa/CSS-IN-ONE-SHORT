@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body{
+            height: 100%;
+            width: 100%;
+        }
+        
+        .container{
+            background-color: red;
+            color: white;
+            height: 455px;
+        }
+
+        .Box{
+            border: 2px solid black;
+        
+              /* transform: translate(45px) rotate(45deg); */
+
+              /* transform: scaleX(4px);
+              transform: scaleY(7px);
+              transform: scaleZ(8px); */
+
+              /* transform: scale(4px); */
+
+              /* transform: skew(4deg, 7deg); */
+        }
+
+        img{
+            width: 455px;
+            transition-property: width;
+            transition-duration: 3s;
+            transition-timing-function: ease-in;
+        }
+        img:hover {
+            width: 56px;
+        }
+    </style>
+    <script>
+        btn.addEvenListener("click", ()=>{
+            
+        })
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="Box">
+          <img src="https://images.unsplash.com/photo-1777195680785-23dbb7768b60?q=50&w=400&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+        </div>
+        <button id="btn">Toggle</button>
+    </div>
+</body>
+</html>

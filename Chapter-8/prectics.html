@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        height: 100%;
+        width: 100%;
+      }
+
+      .progress {
+        background-color: red;
+        height: 3px;
+        animation: load 2s 1s 4 alternate-reverse;
+      }
+      header {
+        height: 122px;
+        background-color: aqua;
+      }
+      main {
+        height: 899px;
+        background-color: blue;
+      }
+
+      @keyframes load {
+        0%{
+            width: 0;
+        }
+
+        50%{
+            width: 60vw;
+        }
+        100%{
+            width: 100vw;
+        }
+      }
+
+      /* img{
+        animation: rotate 2s ease-in infinite  alternate-reverse;
+      } */
+
+        @keyframes rotate {
+            0%{
+                transform: rotate(0deg);
+            }
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+
+        .slider{
+            background-color: aqua;
+            height: 523px;
+            width: 100vw;
+        }
+    </style>
+  </head>
+  <body>
+
+    <div class="slider">
+
+    </div>
+    <div class="progress"></div>
+    <header></header>
+    <main>
+        <!-- <img src="NASA.png" alt="" width="120px" height="120px"> -->
+    </main>
+  </body>
+</html>

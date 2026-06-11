@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Grid Header</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body{
+            height: 100%;
+            width: 100%;
+        }
+        
+        .header{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+}
+
+.logo{
+    font-weight: bold;
+}
+
+.title{
+    font-size: 24px;
+}
+
+.menu{
+    font-size: 18px;
+}
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">LOGO</div>
+    <div class="title">My Website</div>
+    <div class="menu">Home | About | Contact</div>
+</header>
+
+</body>
+</html>

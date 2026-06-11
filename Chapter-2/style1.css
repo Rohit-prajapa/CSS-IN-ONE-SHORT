@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    height: 100%;
+    width: 100%;
+}
+
+.red{
+    color: aqua;
+    background-color: blue;
+}
+
+.green{
+    color: wheat;
+    background-color: chocolate;
+}
+
+body{
+    background-image: url('image.png');
+    background-repeat: repeat-x;
+    background-size: cover;
+    background-size: contain;
+    background-position: top center;
+    background-attachment: fixed;
+}
+
+p{
+    color: aqua;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}

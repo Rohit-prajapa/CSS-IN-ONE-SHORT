@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Navbar</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        nav{
+            background-color:#333;
+            color:white;
+            padding:15px;
+        }
+
+        ul{
+            display:flex;
+            list-style:none;
+            gap:20px;
+        }
+
+        .container{
+            display:flex;
+            justify-content:space-around;
+            align-items:center;
+            height:300px;
+            border:2px solid black;
+        }
+
+        .box{
+            width:150px;
+            height:150px;
+            background-color:skyblue;
+            border:2px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li>🏠 Home</li>
+            <li>About</li>
+            <li>Contact</li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="box">Div 1</div>
+        <div class="box">Div 2</div>
+    </div>
+
+</body>
+</html>
